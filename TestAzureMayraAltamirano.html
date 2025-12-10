@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>¿Qué es la Ciberseguridad?</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+
+      /* NUEVA PALETA DE COLORES */
+      --bg: #f4f1fb;
+      --bg-card: #ffffff;
+      --primary: #6a3df2;
+      --primary-soft: rgba(106,61,242,0.12);
+      --accent: #b361f0;
+      --text: #2b2b2b;
+      --muted: #5a5a5a;
+      --border: rgba(106,61,242,0.25);
+    }
+
+    body {
+      background: linear-gradient(135deg, #ebe5ff, #f9f7ff);
+      color: var(--text);
+      padding: 1.5rem;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: 1080px;
+    }
+
+    header {
+      background: var(--bg-card);
+      border-radius: 1.5rem;
+      padding: 2.2rem;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(106,61,242,0.12);
+      margin-bottom: 2rem;
+    }
+
+    h1 span {
+      color: var(--primary);
+    }
+
+    .autor {
+      margin-top: 0.3rem;
+      font-size: 1rem;
+      font-weight: bold;
+      color: var(--accent);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      background: #f0eaff;
+      border: 1px solid var(--border);
+      color: #6b4ba6;
+      margin-bottom: 1rem;
+    }
+
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--primary);
+    }
+
+    main {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 900px) {
+      main {
+        grid-template-columns: 2fr 1.3fr;
+      }
+    }
+
+    section {
+      background: var(--bg-card);
+      border-radius: 1.25rem;
+      border: 1px solid var(--border);
+      padding: 1.6rem;
+      box-shadow: 0 8px 25px rgba(106,61,242,0.08);
+    }
+
+    h2 span {
+      color: var(--primary);
+    }
+
+    ul {
+      padding-left: 1.1rem;
+    }
+
+    .highlight {
+      border-left: 4px solid var(--primary);
+      padding-left: 0.8rem;
+      margin: 1rem 0;
+      background: rgba(106,61,242,0.06);
+      border-radius: 0.4rem;
+    }
+
+    .card {
+      background: var(--primary-soft);
+      padding: 1rem;
+      border-radius: 1rem;
+      border: 1px solid var(--border);
+    }
+
+    .tag {
+      background: #f6f0ff;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.15rem 0.4rem;
+      font-size: 0.75rem;
+      color: var(--primary);
+      text-transform: uppercase;
+    }
+
+    .step-number {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+
+    footer {
+      margin-top: 1.3rem;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #6b5d8f;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="pill">
+        <span class="pill-dot"></span>
+        Introducción a la ciberseguridad
+      </div>
+
+      <h1>Ciberseguridad: <span>mucho más</span> que un firewall y un antivirus</h1>
+
+      <!-- NOMBRE AGREGADO -->
+      <div class="autor">Por: Mayra Lorena Altamirano Crespo</div>
+
+      <p>
+        Pensar que la ciberseguridad es solo “instalar un firewall y poner un antivirus”
+        es como creer que la seguridad de una casa se limita a cerrar la puerta.
+        La ciberseguridad real combina <strong>personas, procesos y tecnología</strong>
+        para proteger la información y asegurar la continuidad operativa.
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>¿Qué es la <span>ciberseguridad</span>?</h2>
+        <p>
+          La ciberseguridad es un conjunto de prácticas, políticas y tecnologías diseñadas
+          para proteger sistemas, redes y datos frente a amenazas digitales.
+        </p>
+
+        <ul>
+          <li><strong>Confidencialidad:</strong> acceso solo a quien corresponde.</li>
+          <li><strong>Integridad:</strong> datos correctos y sin alteración.</li>
+          <li><strong>Disponibilidad:</strong> sistemas funcionando cuando se necesitan.</li>
+        </ul>
+
+        <div class="highlight">
+          La ciberseguridad no es un producto, es un <strong>proceso continuo</strong>.
+        </div>
+
+        <h2>¿Por qué no basta con un firewall y un antivirus?</h2>
+        <p>
+          Estas herramientas son solo una parte. Un ataque puede aprovechar errores humanos,
+          configuraciones deficientes, vulnerabilidades sin parches o accesos mal gestionados.
+        </p>
+
+        <ul>
+          <li>El phishing puede comprometer cuentas aunque el firewall esté activo.</li>
+          <li>Un sistema sin actualizaciones es vulnerable incluso con antivirus.</li>
+          <li>Contraseñas débiles o repetidas abren puertas a atacantes.</li>
+          <li>Errores en la nube exponen datos sin necesidad de un ataque directo.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span>Componentes</span> de una estrategia real</h2>
+
+        <div class="card">
+          <h3>Gobernanza y procesos <span class="tag">Políticas</span></h3>
+          <ul>
+            <li>Control de accesos y contraseñas.</li>
+            <li>Gestión de respaldos.</li>
+            <li>Plan de respuesta a incidentes.</li>
+            <li>Gestión de vulnerabilidades.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Personas y cultura <span class="tag">Concientización</span></h3>
+          <ul>
+            <li>Capacitación en phishing.</li>
+            <li>Buenas prácticas de navegación.</li>
+            <li>Reporte oportuno de incidentes.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Tecnología <span class="tag">Defensa en capas</span></h3>
+          <ul>
+            <li>Firewall + EDR.</li>
+            <li>MFA y gestión de identidades.</li>
+            <li>Cifrado de datos.</li>
+            <li>Monitoreo constante.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Gestión de riesgos <span class="tag">Priorizar</span></h3>
+          <ul>
+            <li>Identificación de activos clave.</li>
+            <li>Análisis de amenazas.</li>
+            <li>Evaluación de impacto.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <section>
+      <h2><span>Pasos</span> para mejorar la ciberseguridad</h2>
+      <div class="step">
+        <div class="step-number">1</div>
+        <p>Inventario de activos.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <p>Evaluación de riesgos.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <p>Definir políticas.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <p>Implementar controles técnicos.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">5</div>
+        <p>Capacitar al personal.</p>
+      </div>
+    </section>
+
+    <footer>
+      Página informativa sobre ciberseguridad — Elaborada para fines educativos.
+    </footer>
+  </div>
+</body>
+</html>
